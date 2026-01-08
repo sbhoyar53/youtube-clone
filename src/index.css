@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* YouTube Clone Design System - Light Theme Only */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 6%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 6%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 6%;
+
+    --primary: 0 72% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 6%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 6%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 0 72% 51%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 6%;
+    --sidebar-primary: 0 72% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 6%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 0 72% 51%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .search-input {
+    @apply px-4 py-2 border border-border rounded-l-full outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all;
+  }
+
+  .search-btn {
+    @apply px-5 py-2 bg-secondary border border-l-0 border-border rounded-r-full hover:bg-gray-200 transition-colors cursor-pointer;
+  }
+
+  .category-btn {
+    @apply px-3 py-1.5 text-sm font-medium bg-secondary rounded-lg hover:bg-gray-200 transition-colors whitespace-nowrap;
+  }
+
+  .category-btn-active {
+    @apply bg-foreground text-background hover:bg-foreground/90;
+  }
+
+  .sidebar-item {
+    @apply flex items-center gap-4 px-3 py-2.5 rounded-lg hover:bg-secondary transition-colors cursor-pointer;
+  }
+
+  .sidebar-item-active {
+    @apply bg-secondary font-medium;
+  }
+
+  .video-card {
+    @apply rounded-xl overflow-hidden hover:shadow-md transition-shadow cursor-pointer;
+  }
+
+  .suggestion-item {
+    @apply flex items-center gap-3 px-4 py-2 hover:bg-secondary cursor-pointer transition-colors;
+  }
+
+  .auth-input {
+    @apply w-full px-4 py-3 border border-border rounded-md outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all;
+  }
+
+  .auth-btn {
+    @apply w-full py-3 bg-blue-600 text-white font-medium rounded-md hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+}
